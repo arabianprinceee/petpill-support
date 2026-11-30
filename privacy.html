@@ -31,11 +31,11 @@
         <a class="back" href="index.html">&larr; Back to Support</a>
 
         <h1>Privacy Policy</h1>
-        <p class="meta"><strong>PetPill</strong><br>Effective Date: August 5, 2026 &middot; Last Updated: November 26, 2026</p>
+        <p class="meta"><strong>PetPill</strong><br>Effective Date: August 5, 2026 &middot; Last Updated: November 27, 2026</p>
 
         <h2>1. Introduction</h2>
-        <p>This Privacy Policy applies to <strong>PetPill</strong> — the iOS app published by Anas Ben Mustafa, App Store ID 6760020801, bundle identifier <code>benmustafaa.pillpet</code>. PetPill is the name shown on your device and throughout the app; its App Store listing may appear under a longer descriptive title.</p>
-        <p>This Privacy Policy describes how PetPill ("the App," "we," "us," or "our") collects, uses, stores, and shares information when you use our mobile application and related services, including our iOS widget, Apple Watch companion app and the PetPill website (collectively, the "Services").</p>
+        <p>This Privacy Policy applies to <strong>PetPill</strong> — the app for iPhone, iPad and Mac published by Anas Ben Mustafa, App Store ID 6760020801, bundle identifier <code>benmustafaa.pillpet</code>. PetPill is the name shown on your device and throughout the app; its App Store listing may appear under a longer descriptive title.</p>
+        <p>This Privacy Policy describes how PetPill ("the App," "we," "us," or "our") collects, uses, stores, and shares information when you use our app on iPhone, iPad or Mac and related services, including our iOS widget, Apple Watch companion app and the PetPill website (collectively, the "Services").</p>
         <p>By downloading, installing, or using the App, you acknowledge that you have read and understood this Privacy Policy. If you do not agree with the practices described herein, please do not use the App.</p>
 
         <hr>
@@ -76,7 +76,7 @@
             <li>Device identifiers (IDFA, IDFV, or similar)</li>
             <li>Your device's location or geolocation (see Section 2.2 for clinic locations)</li>
             <li>Health data about people (the App does not integrate with Apple HealthKit; all health information in the App concerns your pets)</li>
-            <li>Contacts or microphone data, or anything from your camera other than a lab report you choose to scan (Section 7.1)</li>
+            <li>Contacts or microphone data, or anything from your camera other than a lab report or document you choose to scan, or a diary photo you choose to take (Section 7.1)</li>
             <li>Reading access to your calendar (see Section 7 — the App can write events, never read them)</li>
             <li>Browsing history</li>
             <li>Advertising identifiers, and any form of cross-app or cross-site tracking</li>
@@ -163,7 +163,7 @@
         <p>To tell one visitor from another without a cookie, PostHog derives a temporary identifier from your IP address and browser details combined with a secret that changes every day, so it cannot recognise you on another day or on another website. Website visits are kept apart from the App's analytics (Section 2.6) and are never linked to them or to you. The website shows no advertising and does no cross-site tracking.</p>
         <p>The website is hosted by <strong>GitHub Pages</strong>. Like any web host, GitHub receives your IP address and the details of each request in order to serve the page; see the <a href="https://docs.github.com/site-policy/privacy-policies/github-general-privacy-statement">GitHub Privacy Statement</a>.</p>
         <h3>2.8 Apple Ads Attribution</h3>
-        <p>We advertise PetPill in the App Store through <strong>Apple Ads</strong>. To learn which of our ads lead people to install the App and to subscribe, the App asks Apple whether it was downloaded after one of those ads. It asks with a one-time token that iOS creates for this purpose (Apple's AdServices framework). The token is not your device's advertising identifier (IDFA), and asking needs no tracking permission. Apple's answer says only:</p>
+        <p>We advertise PetPill in the App Store through <strong>Apple Ads</strong>. To learn which of our ads lead people to install the App and to subscribe, the App asks Apple whether it was downloaded after one of those ads. It asks with a one-time token that iOS (or macOS, on a Mac) creates for this purpose (Apple's AdServices framework). The token is not your device's advertising identifier (IDFA), and asking needs no tracking permission. Apple's answer says only:</p>
         <ul>
             <li><strong>Whether the download followed one of our ads</strong> — a tap on the ad up to 30 days before, or a view of it in the 24 hours before</li>
             <li><strong>For a download that did</strong>: Apple's numeric identifiers for our campaign, ad group, keyword and ad that led to it, whether the ad was tapped or only seen, whether it was a first download or a re-download, and where on the App Store the ad appeared</li>
@@ -198,7 +198,7 @@
         <h2>4. Data Storage and Security</h2>
 
         <h3>4.1 On-Device Storage</h3>
-        <p>All App data is stored locally on your device using Apple's Core Data framework in an encrypted SQLite database. The database resides within the App's sandboxed container and benefits from iOS file-level encryption (Data Protection).</p>
+        <p>All App data is stored locally on your device using Apple's Core Data framework in an encrypted SQLite database. The database resides within the App's sandboxed container and is protected by your device's encryption: Data Protection on iPhone and iPad, and FileVault on a Mac when it is turned on.</p>
         <p><strong>Unfinished setup.</strong> When the upgrade screen appears at the end of initial setup, what you have entered so far — your pet's details and photo, its medication and schedule, anything else you added (such as a weight, a scanned blood test report or a diary entry) and your answers to the setup questions — is also saved to a file in the same sandboxed container, so it is not lost if you leave the App there. The file stays on your device: it is excluded from iCloud Backup, never synchronized or sent anywhere, and deleted as soon as you finish setup or delete the App. The App's Home Screen menu (shown when you press and hold its icon) can show your pet's name and, until you finish setup, its first medication's name and time; iOS draws that menu on your device, and nothing is sent anywhere.</p>
 
         <h3>4.2 iCloud Synchronization</h3>
@@ -228,7 +228,7 @@
             <tr><td>Apple (MapKit)</td><td>Clinic search</td><td>The clinic search text you type (Section 2.2)</td></tr>
             <tr><td>Apple (EventKit)</td><td>Calendar export</td><td>Appointment details you choose to export (Section 7)</td></tr>
             <tr><td>Apple (App Store)</td><td>Payment processing</td><td>Payment and transaction details (managed entirely by Apple)</td></tr>
-            <tr><td>Apple (Apple Ads)</td><td>Telling us whether a download followed one of our Apple Ads ads (Section 2.8)</td><td>A one-time attribution token created by iOS</td></tr>
+            <tr><td>Apple (Apple Ads)</td><td>Telling us whether a download followed one of our Apple Ads ads (Section 2.8)</td><td>A one-time attribution token created by iOS or macOS</td></tr>
             <tr><td>RevenueCat, Inc.</td><td>Purchase verification, and which of our Apple Ads ads led to purchases (Section 2.8)</td><td>Anonymous user ID, purchase receipts, the Apple Ads attribution token from Section 2.8, and (while analytics is on) the analytics ID from Section 2.6</td></tr>
             <tr><td>PostHog, Inc.</td><td>Counting visits to the PetPill website (Section 2.7)</td><td>The page viewed and the page before it, browser and device type, screen size, language, time zone, and taps on the App Store button. No cookies, and no stored IP address.</td></tr>
             <tr><td>GitHub, Inc.</td><td>Hosting the PetPill website (Section 2.7)</td><td>Your IP address and the details of each page request</td></tr>
